@@ -1,0 +1,68 @@
+/* Gradient background */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+/* Glass container */
+.container {
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(15px);
+    padding: 40px;
+    border-radius: 15px;
+    text-align: center;
+    color: white;
+    width: 350px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+}
+
+/* Input box */
+.input-box {
+    position: relative;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    margin-top: 15px;
+    font-size: 16px;
+}
+
+/* Show password icon */
+#toggle {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+}
+
+/* Strength bar */
+.strength-bar {
+    height: 8px;
+    width: 100%;
+    background: rgba(255,255,255,0.2);
+    border-radius: 10px;
+    margin-top: 15px;
+}
+
+#bar {
+    height: 100%;
+    width: 0%;
+    border-radius: 10px;
+    transition: 0.4s;
+}
+
+/* Strength text */
+#strength {
+    margin-top: 15px;
+    font-weight: bold;
+}
